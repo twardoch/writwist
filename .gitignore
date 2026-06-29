@@ -1,5 +1,10 @@
 .mypy_cache/
 .idea/
+.venv/
+.venv*/
+
+# hatch-vcs generated version file
+src/writwist/_version.py
 
 *.code-workspace
 
