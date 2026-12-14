@@ -12,56 +12,39 @@ license = { text = "Apache-2.0" }
 authors = [{ name = "Adam Twardoch", email = "adam+github@twardoch.com" }]
 requires-python = ">=3.10"
 # Core package has no mandatory heavy deps; use writwist[full] for all engines
-dependencies = [
-    "langcodes>=3.1.0",
-    "yaplon>=1.5.7",
-]
+dependencies = ["langcodes>=3.1.0", "yaplon>=1.5.7"]
 keywords = [
-    "transliteration",
-    "unicode",
-    "scripts",
-    "languages",
-    "transliterator",
-    "convert",
-    "cli",
+  "transliteration",
+  "unicode",
+  "scripts",
+  "languages",
+  "transliterator",
+  "convert",
+  "cli",
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Environment :: Console",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Text Processing :: Linguistic",
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Linguistic",
 ]
 
 [project.optional-dependencies]
 # Language detection engines
-detection = [
-    "fasttext-langdetect>=1.0.2",
-    "lumi-language-id>=0.2.1",
-]
+detection = ["fasttext-langdetect>=1.0.2", "lumi-language-id>=0.2.1"]
 # Core transliteration engine (Aksharamukha + XML support)
-transliteration = [
-    "aksharamukha>=1.8.1",
-    "lxml>=4.6.2",
-]
+transliteration = ["aksharamukha>=1.8.1", "lxml>=4.6.2"]
 # Text shaping for complex scripts (Indic, Arabic)
-shaping = [
-    "uharfbuzz>=0.16.1",
-]
+shaping = ["uharfbuzz>=0.16.1"]
 # All optional engines bundled
-full = [
-    "writwist[detection,transliteration,shaping]",
-]
-dev = [
-    "pytest>=7.0",
-    "ruff>=0.4",
-    "mypy>=1.0",
-]
+full = ["writwist[detection,transliteration,shaping]"]
+dev = ["pytest>=7.0", "ruff>=0.4", "mypy>=1.0"]
 
 [project.urls]
 Homepage = "https://twardoch.github.io/writwist/"

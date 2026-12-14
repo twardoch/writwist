@@ -19,20 +19,20 @@ pip install writwist[full]    # all engines (aksharamukha, fasttext, uharfbuzz)
 
 > **Status:** Pre-release (v0.1.x). Core transliteration API is planned for v1.0.
 
----
+______________________________________________________________________
 
 ## Supported script pairs
 
 Writwist delegates to Aksharamukha, which covers 100+ scripts including:
 
-| Family | Scripts |
-|---|---|
+| Family          | Scripts                                                             |
+| --------------- | ------------------------------------------------------------------- |
 | Indic (Brahmic) | Devanagari, Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, … |
-| Semitic | Arabic, Hebrew, Syriac |
-| European | Latin (all variants), Cyrillic, Greek, Armenian, Georgian |
-| East Asian | IPA, romanisation schemes (Hepburn, Pinyin, …) |
+| Semitic         | Arabic, Hebrew, Syriac                                              |
+| European        | Latin (all variants), Cyrillic, Greek, Armenian, Georgian           |
+| East Asian      | IPA, romanisation schemes (Hepburn, Pinyin, …)                      |
 
----
+______________________________________________________________________
 
 ## Installation
 
@@ -43,14 +43,14 @@ pip install writwist[full]     # adds aksharamukha, fasttext-langdetect, uharfbu
 
 ### Extras breakdown
 
-| Extra | What it adds |
-|---|---|
-| `detection` | `fasttext-langdetect`, `lumi-language-id` — automatic language ID |
-| `transliteration` | `aksharamukha`, `lxml` — script conversion engine |
-| `shaping` | `uharfbuzz` — text shaping for Indic/Arabic rendering |
-| `full` | all three extras above |
+| Extra             | What it adds                                                      |
+| ----------------- | ----------------------------------------------------------------- |
+| `detection`       | `fasttext-langdetect`, `lumi-language-id` — automatic language ID |
+| `transliteration` | `aksharamukha`, `lxml` — script conversion engine                 |
+| `shaping`         | `uharfbuzz` — text shaping for Indic/Arabic rendering             |
+| `full`            | all three extras above                                            |
 
----
+______________________________________________________________________
 
 ## CLI usage (planned for v1.0)
 
@@ -67,7 +67,7 @@ writwist "Hello world" --to Tamil
 writwist --version
 ```
 
----
+______________________________________________________________________
 
 ## Python API (planned for v1.0)
 
@@ -79,15 +79,15 @@ lang = detect_language(text)          # "hi-Latn"
 result = transliterate(text, to="hi-Deva")  # "नमस्ते दुनिया"
 ```
 
----
+______________________________________________________________________
 
 ## Language detection accuracy
 
 Auto-detection relies on [fastText](https://fasttext.cc/) (176 languages) and
 [lumi-language-id](https://github.com/kbatsuren/lumi-language-id). Short strings
-(<10 chars) may mis-detect — supply explicit `--from` tags when accuracy matters.
+(\<10 chars) may mis-detect — supply explicit `--from` tags when accuracy matters.
 
----
+______________________________________________________________________
 
 ## Text shaping
 
@@ -96,13 +96,13 @@ influence each other's rendered form. Writwist uses
 [uharfbuzz](https://github.com/harfbuzz/uharfbuzz) (Python bindings for HarfBuzz)
 to produce correctly shaped output for rendering pipelines.
 
----
+______________________________________________________________________
 
 ## License
 
 Apache License 2.0. Dependencies carry their own licenses (Aksharamukha: AGPL-3.0,
 langcodes: MIT, fasttext-langdetect: MIT, uharfbuzz: Apache-2.0).
 
----
+______________________________________________________________________
 
 *Author: [Adam Twardoch](https://github.com/twardoch)*

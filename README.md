@@ -12,7 +12,7 @@ pip install writwist           # lightweight core
 pip install writwist[full]     # all engines
 ```
 
----
+______________________________________________________________________
 
 ## What it does
 
@@ -27,7 +27,7 @@ pip install writwist[full]     # all engines
 - **Linguists and researchers** working with multilingual corpora
 - **Content creators** making text accessible across linguistic communities
 
----
+______________________________________________________________________
 
 ## Installation
 
@@ -38,14 +38,14 @@ pip install writwist[full]     # + aksharamukha, fasttext-langdetect, uharfbuzz
 
 ### Optional extras
 
-| Extra | Packages added |
-|---|---|
-| `detection` | `fasttext-langdetect`, `lumi-language-id` |
-| `transliteration` | `aksharamukha`, `lxml` |
-| `shaping` | `uharfbuzz` |
-| `full` | all three above |
+| Extra             | Packages added                            |
+| ----------------- | ----------------------------------------- |
+| `detection`       | `fasttext-langdetect`, `lumi-language-id` |
+| `transliteration` | `aksharamukha`, `lxml`                    |
+| `shaping`         | `uharfbuzz`                               |
+| `full`            | all three above                           |
 
----
+______________________________________________________________________
 
 ## CLI (planned for v1.0)
 
@@ -73,7 +73,7 @@ lang = detect_language(text)                 # "hi-Latn"
 result = transliterate(text, to="hi-Deva")  # "नमस्ते दुनिया"
 ```
 
----
+______________________________________________________________________
 
 ## Development
 
@@ -98,7 +98,7 @@ uvx ruff check src tests
 uvx ruff format src tests
 ```
 
----
+______________________________________________________________________
 
 ## Architecture
 
@@ -116,24 +116,24 @@ writwist/
 
 ### Dependencies
 
-| Package | Role | License |
-|---|---|---|
-| `langcodes` | BCP 47 language tag parsing | MIT |
-| `yaplon` | Data format utilities | MIT |
-| `aksharamukha` | Script conversion engine (100+ scripts) | AGPL-3.0 |
-| `fasttext-langdetect` | Fast language identification (176 langs) | MIT |
-| `lumi-language-id` | Alternative language detector | MIT |
-| `uharfbuzz` | HarfBuzz text shaping bindings | Apache-2.0 |
-| `lxml` | XML/HTML processing for Aksharamukha | BSD |
+| Package               | Role                                     | License    |
+| --------------------- | ---------------------------------------- | ---------- |
+| `langcodes`           | BCP 47 language tag parsing              | MIT        |
+| `yaplon`              | Data format utilities                    | MIT        |
+| `aksharamukha`        | Script conversion engine (100+ scripts)  | AGPL-3.0   |
+| `fasttext-langdetect` | Fast language identification (176 langs) | MIT        |
+| `lumi-language-id`    | Alternative language detector            | MIT        |
+| `uharfbuzz`           | HarfBuzz text shaping bindings           | Apache-2.0 |
+| `lxml`                | XML/HTML processing for Aksharamukha     | BSD        |
 
----
+______________________________________________________________________
 
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
 Dependencies use their own licenses (see table above).
 
----
+______________________________________________________________________
 
 *Author: Adam Twardoch ([adam+github@twardoch.com](mailto:adam+github@twardoch.com))*
 *Docs: [twardoch.github.io/writwist](https://twardoch.github.io/writwist/)*

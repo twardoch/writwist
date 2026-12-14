@@ -3,9 +3,7 @@ title: "Writwist"
 description: "Intelligent transliteration metapackage for Python — converts text between writing systems"
 baseurl: "/writwist"
 url: "https://twardoch.github.io"
-
 remote_theme: just-the-docs/just-the-docs
-
 # Just the Docs settings
 color_scheme: light
 search_enabled: true
@@ -15,9 +13,7 @@ aux_links:
     - "https://github.com/twardoch/writwist"
   "PyPI":
     - "https://pypi.org/project/writwist/"
-
 footer_content: "Copyright &copy; 2025 Adam Twardoch. Apache-2.0 License."
-
 plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
